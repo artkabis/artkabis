@@ -1,212 +1,93 @@
 
 <a href="https://github.com/artkabis"> <img src="https://img.shields.io/badge/Follow%20Me-Click%20Here!-blue?style=for-the-badge&logo=github" /> </a>
+<p align="center">
+  <a href="https://artkabis.github.io/Peras/">
+    <img src="https://raw.githubusercontent.com/artkabis/Peras/main/github-profile/artkabis.webp" width="1000" alt="ARTKABIS, écrit en grains de lumière à côté de la lettre Π, trois anneaux de feu autour d’elle">
+  </a>
+</p>
 
-```javascript:
+<p align="center">
+  <b>Développeur web, de la page au serveur, et auteur du langage <a href="https://github.com/artkabis/Peras">Peras</a>.</b><br>
+  <a href="https://artkabis.fr">artkabis.fr</a> &nbsp;·&nbsp; <a href="https://fr.linkedin.com/in/gregory-nicolle-artkabis">LinkedIn</a>
+</p>
 
+<p align="center">
+  <sub>Ce nom est fait de 17 000 grains de lumière, conduits par un module Peras de 8 Ko.</sub>
+</p>
 
+## En ce moment : Peras
 
-                                                                                                                                   
-         .8.          8 888888888o. 8888888 8888888888 8 8888     ,88'          .8.          8 888888888o    8 8888    d888888o.   
-        .888.         8 8888    `88.      8 8888       8 8888    ,88'          .888.         8 8888    `88.  8 8888  .`8888:' `88. 
-       :88888.        8 8888     `88      8 8888       8 8888   ,88'          :88888.        8 8888     `88  8 8888  8.`8888.   Y8 
-      . `88888.       8 8888     ,88      8 8888       8 8888  ,88'          . `88888.       8 8888     ,88  8 8888  `8.`8888.     
-     .8. `88888.      8 8888.   ,88'      8 8888       8 8888 ,88'          .8. `88888.      8 8888.   ,88'  8 8888   `8.`8888.    
-    .8`8. `88888.     8 888888888P'       8 8888       8 8888 88'          .8`8. `88888.     8 8888888888    8 8888    `8.`8888.   
-   .8' `8. `88888.    8 8888`8b           8 8888       8 888888<          .8' `8. `88888.    8 8888    `88.  8 8888     `8.`8888.  
-  .8'   `8. `88888.   8 8888 `8b.         8 8888       8 8888 `Y8.       .8'   `8. `88888.   8 8888      88  8 8888 8b   `8.`8888. 
- .888888888. `88888.  8 8888   `8b.       8 8888       8 8888   `Y8.    .888888888. `88888.  8 8888    ,88'  8 8888 `8b.  ;8.`8888 
-.8'       `8. `88888. 8 8888     `88.     8 8888       8 8888     `Y8. .8'       `8. `88888. 8 888888888P    8 8888  `Y8888P ,88P' 
-                                          
-````
-# 🟣 ARTKABIS // CYBERNETIC DEV NODE  
-`status: online` • `access level: root` • `mode: dark-terminal`
+**La syntaxe de TypeScript, la rigueur de Rust.** Peras est un langage pour le web, dont le compilateur est écrit en Rust. Ses modules deviennent du WebAssembly à la mémoire exacte, sans ramasse-miettes, ou du JavaScript tenu par le compilateur. Et tant qu’une erreur reste, rien ne se construit.
 
-> Initializing profile…  
-> Loading repositories…  
-> Decrypting categories…  
-> Rendering interface…  
+```ts
+export fn average(samples: Array<f64>): f64 {
+  return samples.reduce((sum, x) => sum + x, 0.0) / samples.length.toF64();
+}
+```
 
----
+**[Découvrir](https://artkabis.github.io/Peras/fr/)** &nbsp;·&nbsp; **[Essayer dans le navigateur](https://artkabis.github.io/Peras/fr/try.html)** &nbsp;·&nbsp; [Documentation](https://artkabis.github.io/Peras/fr/docs.html) &nbsp;·&nbsp; [Code source](https://github.com/artkabis/Peras) &nbsp;·&nbsp; [In English](https://artkabis.github.io/Peras/)
 
-# 🗂️ TABLE DES MATIÈRES
-- [⚙️ Langage](#%EF%B8%8F-langage)
-- [🧠 Backend, APIs & Data Tools](#-backend-apis--data-tools)
-- [🎨 Frontend, UI & Expériences Web](#-frontend-ui--expériences-web)
-- [🧩 Extensions, Plugins & Tools](#-extensions-plugins--tools)
-- [📱 Mobile, Audio & Applications](#-mobile-audio--applications)
-- [🧭 Divers & Expérimentations](#-divers--expérimentations)
-- [🧬 Profil GitHub](#-profil-github)
-- [🛰️ Contact & Réseaux](#%EF%B8%8F-contact--réseaux)
+<a href="https://artkabis.github.io/Peras/infinities/?lang=fr"><img src="https://raw.githubusercontent.com/artkabis/Peras/main/website/home/src/pictures/infinities.webp" width="100%" alt="Un trou noir et son disque de feu, courbé au-dessus de son ombre, tels que la simulation les dessine"></a>
 
----
+**[Les deux infinis](https://artkabis.github.io/Peras/infinities/?lang=fr)** : tous les âges et toutes les tailles sur un anneau sans fin, de la première lumière de l’univers à un proton, calculés par Peras dans votre navigateur. Avec une voix et un orchestre.
 
-# ⚙️ Langage  
-`tags: compiler • webassembly • typescript • rust • language • wasm`
+<p>
+  <a href="https://artkabis.github.io/Peras/playground/?lang=fr"><img src="https://raw.githubusercontent.com/artkabis/Peras/main/website/home/src/pictures/garden.webp" width="32%" alt="Des fleurs nettes à côté d’une image stockée devenue un aplat vert"></a>
+  <a href="https://artkabis.github.io/Peras/observatory/?lang=fr"><img src="https://raw.githubusercontent.com/artkabis/Peras/main/website/home/src/pictures/observatory.webp" width="32%" alt="Chaque mesure de Peras face à TypeScript, sur un seul axe"></a>
+  <a href="https://artkabis.github.io/Peras/game/"><img src="https://raw.githubusercontent.com/artkabis/Peras/main/website/home/src/pictures/game.webp" width="32%" alt="Midtown Manhattan la nuit, des taxis jaunes"></a>
+</p>
 
-### 🪐 **[Peras](https://github.com/artkabis/Peras)**
-Langage de programmation web à syntaxe TypeScript et rigueur type Rust, compilant directement vers du WebAssembly sans ramasse-miettes.  
-**Stack :** Rust · WebAssembly (TLSF) · TypeScript · Vite  
-**Features :** Modules `.peras` (WASM sans GC, multithreading) et `.apeiron` (JS typé DOM/Web), gestion mémoire à ownership, [Documentation & Playground](https://github.io).
+- **[Le jardin d’Apeiron](https://artkabis.github.io/Peras/playground/?lang=fr)** : un paysage de quelques Ko qui fleurit encore, zoomé 65 536 fois.
+- **[L’observatoire](https://artkabis.github.io/Peras/observatory/?lang=fr)** : Peras face à TypeScript, mesuré sur votre machine, là où il gagne et là où il perd.
+- **[Manhattan au jet pack](https://artkabis.github.io/Peras/game/)** : un jeu, Midtown la nuit, 8 851 immeubles à leur place.
 
----
+## Et aussi
 
+<details open>
+<summary><b>Web et création</b></summary>
 
-# 🧠 Backend, APIs & Data Tools  
-`tags: backend • api • data • security • crypto • nlp`
+- [guitarTuner](https://github.com/artkabis/guitarTuner) : un accordeur de guitare dans le navigateur
+- [immersive_experience](https://github.com/artkabis/immersive_experience) : des expériences web immersives
+- [spaceInvaders](https://github.com/artkabis/spaceInvaders) : le classique, refait
+- [retrodigital-app](https://github.com/artkabis/retrodigital-app) : une application au style old-school
+- [mindSetValue](https://github.com/artkabis/mindSetValue) : des valeurs mentales mises en image
+- [myShopBooking](https://github.com/artkabis/myShopBooking) : la réservation pour une boutique
+- [a_dev_for_hire](https://github.com/artkabis/a_dev_for_hire) : mes services, en une page
 
-### 🔗 **[perfectlinks-v2](https://github.com/artkabis/perfectlinks-v2)**
-Analyse avancée du maillage interne.  
-**Stack :** Node.js · PostgreSQL  
-**Features :** Auth JWT, gestion utilisateurs, analyse interne/externe.
+</details>
 
----
+<details>
+<summary><b>Données, API et sécurité</b></summary>
 
-### 🧪 **[dataCherckerWebTools](https://github.com/artkabis/dataCherckerWebTools)**
-Outils web pour vérifier, analyser et manipuler des données.  
-**Stack :** JavaScript
+- [perfectlinks-v2](https://github.com/artkabis/perfectlinks-v2) : le maillage interne d’un site, analysé (Node.js, PostgreSQL)
+- [dataCherckerWebTools](https://github.com/artkabis/dataCherckerWebTools) : vérifier et manipuler des données
+- [sentiment-analyser-model](https://github.com/artkabis/sentiment-analyser-model) : les sentiments d’un texte
+- [vocalEncryptPostQuantic](https://github.com/artkabis/vocalEncryptPostQuantic) : le chiffrement post-quantique de la voix, une expérience
+- [keyPairGenerator](https://github.com/artkabis/keyPairGenerator) : des paires de clés cryptographiques
+- [rssgenerator](https://github.com/artkabis/rssgenerator) : un flux RSS, simplement
 
----
+</details>
 
-### 📰 **[rssgenerator](https://github.com/artkabis/rssgenerator)**
-Générateur RSS simple, rapide, efficace.  
-**Stack :** JavaScript
+<details>
+<summary><b>Mobile, audio et image</b></summary>
 
----
+- [signalAndroid](https://github.com/artkabis/signalAndroid) : autour d’un client Android type Signal (Kotlin)
+- [voicelive_pro](https://github.com/artkabis/voicelive_pro) : le traitement de la voix (Python)
+- [ImageWhisper](https://github.com/artkabis/ImageWhisper) : reconnaître et transformer des images
+- [privatechat](https://github.com/artkabis/privatechat) : une messagerie privée minimaliste
 
-### 🧬 **[sentiment-analyser-model](https://github.com/artkabis/sentiment-analyser-model)**
-Analyseur de sentiments basé sur un modèle NLP.  
-**Stack :** TypeScript
+</details>
 
----
+<details>
+<summary><b>Extensions et WordPress</b></summary>
 
-### 🔐 **[vocalEncryptPostQuantic](https://github.com/artkabis/vocalEncryptPostQuantic)**
-Expérimentation autour du chiffrement vocal post‑quantique.  
-**Stack :** JavaScript
+- [links-images-checker](https://github.com/artkabis/links-images-checker-main) : liens brisés et images manquantes, dans Chrome
+- [toolsWP](https://github.com/artkabis/toolsWP) : des outils pour WordPress
+- [wp-migtation](https://github.com/artkabis/wp-migtation) : migrer un site WordPress
 
----
+</details>
 
-### 🔑 **[keyPairGenerator](https://github.com/artkabis/keyPairGenerator)**
-Générateur de paires de clés cryptographiques.  
-**Stack :** JavaScript
+<br>
+<p align="center"><sub>Build. Break. Learn. Repeat.</sub></p>
 
----
-
-# 🎨 Frontend, UI & Expériences Web  
-`tags: frontend • ui • ux • webapp • creative`
-
-### 🎸 **[guitarTuner](https://github.com/artkabis/guitarTuner)**
-Accordeur de guitare dans le navigateur.  
-**Stack :** TypeScript · Vite · TailwindCSS
-
----
-
-### 🌀 **[immersive_experience](https://github.com/artkabis/immersive_experience)**
-Expériences web immersives et interactives.  
-**Stack :** JavaScript
-
----
-
-### 🛍️ **[myShopBooking](https://github.com/artkabis/myShopBooking)**
-Système de réservation simple pour boutiques.  
-**Stack :** JavaScript
-
----
-
-### 🧠 **[mindSetValue](https://github.com/artkabis/mindSetValue)**
-Visualisation de valeurs mentales.  
-**Stack :** JavaScript
-
----
-
-### 🕹️ **[spaceInvaders](https://github.com/artkabis/spaceInvaders)**
-Remake du classique Space Invaders.  
-**Stack :** HTML
-
----
-
-### 🕹️ **[retrodigital-app](https://github.com/artkabis/retrodigital-app)**
-Application rétro‑digitale au style old‑school.  
-**Stack :** JavaScript
-
----
-
-# 🧩 Extensions, Plugins & Tools  
-`tags: chrome-extension • wordpress • tools • utilities`
-
-### 🖼️ **[links-images-checker-main](https://github.com/artkabis/links-images-checker-main)**
-Extension Chrome pour détecter liens brisés & images manquantes.  
-**Stack :** JavaScript · Chrome Extension API
-
----
-
-### 🧰 **[toolsWP](https://github.com/artkabis/toolsWP)**
-Outils divers pour WordPress (JS, HTML, CSS).  
-**Stack :** HTML · JS · CSS
-
----
-
-### 🔧 **[wp-migtation](https://github.com/artkabis/wp-migtation)**
-Scripts et outils pour migration WordPress.  
-**Stack :** HTML
-
----
-
-# 📱 Mobile, Audio & Applications  
-`tags: mobile • android • audio • python • imaging`
-
-### 📡 **[signalAndroid](https://github.com/artkabis/signalAndroid)**
-Expérimentations autour d’un client Android type Signal.  
-**Stack :** Kotlin
-
----
-
-### 🎤 **[voicelive_pro](https://github.com/artkabis/voicelive_pro)**
-Traitement vocal avancé et outils audio.  
-**Stack :** Python
-
----
-
-### 🖼️ **[ImageWhisper](https://github.com/artkabis/ImageWhisper)**
-Projet autour de la reconnaissance ou transformation d’images.  
-**Stack :** TypeScript
-
----
-
-### 🔒 **[privatechat](https://github.com/artkabis/privatechat)**
-Chat privé minimaliste et sécurisé.  
-**Stack :** JavaScript · MIT License
-
----
-
-# 🧭 Divers & Expérimentations  
-`tags: misc • creative • web • showcase`
-
-### 💼 **[a_dev_for_hire](https://github.com/artkabis/a_dev_for_hire)**
-Mini‑site pour présenter tes services de dev.
-
----
-
-# 🧬 Profil GitHub  
-`tags: profile • meta`
-
-### 🧾 **[artkabis](https://github.com/artkabis/artkabis)**
-Repo spécial utilisé pour personnaliser mon profil GitHub.
-
----
-
-# 🛰️ Contact & Réseaux
-
-> uplink established  
-> awaiting transmission…
-
-- 🌐 Portfolio : - [Artkabis.fr](https://artkabis.fr)
-- 💼 LinkedIn : [Artkabis Linkedin](https://fr.linkedin.com/in/gregory-nicolle-artkabis)
-
-
----
-
-> session terminated  
-> connection closed  
-
-**“Build. Break. Learn. Repeat.”**
 
