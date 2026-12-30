@@ -29,6 +29,7 @@
 ---
 
 # 🗂️ TABLE DES MATIÈRES
+- [⚙️ Langage](#-langage)
 - [🧠 Backend, APIs & Data Tools](#-backend-apis--data-tools)
 - [🎨 Frontend, UI & Expériences Web](#-frontend-ui--expériences-web)
 - [🧩 Extensions, Plugins & Tools](#-extensions-plugins--tools)
