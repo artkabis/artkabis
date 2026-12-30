@@ -43,7 +43,7 @@
 # ⚙️ Langage  
 `tags: compiler • webassembly • typescript • rust • language • wasm`
 
-### 🪐 **[Peras](https://github.com](https://github.com/artkabis/Peras)**
+### 🪐 **[Peras](https://github.com/artkabis/Peras)**
 Langage de programmation web à syntaxe TypeScript et rigueur type Rust, compilant directement vers du WebAssembly sans ramasse-miettes.  
 **Stack :** Rust · WebAssembly (TLSF) · TypeScript · Vite  
 **Features :** Modules `.peras` (WASM sans GC, multithreading) et `.apeiron` (JS typé DOM/Web), gestion mémoire à ownership, [Documentation & Playground](https://github.io).
