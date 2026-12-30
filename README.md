@@ -29,14 +29,14 @@
 ---
 
 # 🗂️ TABLE DES MATIÈRES
-- [⚙️ Langage](#-langage)
+- [⚙️ Langage](#%EF%B8%8F-langage)
 - [🧠 Backend, APIs & Data Tools](#-backend-apis--data-tools)
 - [🎨 Frontend, UI & Expériences Web](#-frontend-ui--expériences-web)
 - [🧩 Extensions, Plugins & Tools](#-extensions-plugins--tools)
 - [📱 Mobile, Audio & Applications](#-mobile-audio--applications)
 - [🧭 Divers & Expérimentations](#-divers--expérimentations)
 - [🧬 Profil GitHub](#-profil-github)
-- [🛰️ Contact & Réseaux](#-contact--réseaux)
+- [🛰️ Contact & Réseaux](#%EF%B8%8F-contact--réseaux)
 
 ---
 
